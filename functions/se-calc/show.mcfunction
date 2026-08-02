@@ -1,0 +1,1 @@
+execute if score global onoff matches 1 as @a run titleraw @s actionbar {"rawtext":[{"text":"§eX: "},{"score":{"name":"global","objective":"x"}},{"text":" §a| Y: "},{"score":{"name":"global","objective":"y"}},{"text":" §c| R: "},{"score":{"name":"global","objective":"result"}}]}

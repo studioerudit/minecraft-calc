@@ -9,11 +9,11 @@ Addon создаётся с помощью программы bridge. где в 
 - Для текущего игрока:
 
 ```mcfunction
-execute as @p run function calc/press_0
+execute as @p run function press_onoff
 ```
 
 - Для всех игроков находящихся в данный момент в игре:
 
 ```mcfunction
-execute as @a run function calc/press_init
+execute as @a run function press_init
 ```
